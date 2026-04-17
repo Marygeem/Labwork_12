@@ -1,0 +1,5 @@
+alice,password123,alice@gmail.com
+marjona,password456,marjona@gmail.com
+zarina,passowrd678,zarina@gmail.com
+Marjona,123456789,Marjona@gmail.com
+Feruza,987654321,ferua@gmail.com
